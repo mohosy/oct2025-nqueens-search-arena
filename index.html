@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N-Queens Search Arena</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="layout">
+    <header class="hero">
+      <p class="eyebrow">Algorithm Visualizer</p>
+      <h1>N-Queens Search Arena</h1>
+      <p>Animated backtracking solver with constraint heatmaps and search efficiency metrics.</p>
+    </header>
+
+    <section class="panel controls">
+      <h2>Search Controls</h2>
+      <label>
+        Board Size (N)
+        <input id="size" type="range" min="4" max="14" value="10" />
+        <span id="sizeVal">10</span>
+      </label>
+      <label>
+        Steps Per Frame
+        <input id="speed" type="range" min="1" max="80" value="18" />
+        <span id="speedVal">18</span>
+      </label>
+      <label>
+        Strategy
+        <select id="strategy">
+          <option value="left" selected>Left-to-Right</option>
+          <option value="center">Center-First</option>
+          <option value="random">Randomized</option>
+        </select>
+      </label>
+      <div class="buttons">
+        <button id="toggleBtn" type="button">Pause</button>
+        <button id="stepBtn" type="button">Single Step</button>
+        <button id="restartBtn" type="button">Restart</button>
+      </div>
+      <div id="stats" class="stats"></div>
+    </section>
+
+    <section class="panel board-wrap">
+      <canvas id="boardCanvas" width="920" height="920"></canvas>
+      <canvas id="chartCanvas" width="920" height="220"></canvas>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
